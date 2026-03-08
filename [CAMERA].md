@@ -292,7 +292,7 @@ Affects the overall brightness of all entities in the current scene. **Lower val
 
 - When using the "entity viewer" mode, cycling between entities will sometimes make the camera focus into "empty space" or be placed under the ground. If this is the case, keep holding the number keys 1/2 to skip them.
 
-The reason for this is that you are looking at entities that are not yet activated and waiting to spawn if some conditions are met or are entities used as either object spawners or as "sensors" and do not have a 3D model assigned.
+  The reason for this is that you are looking at entities that are not yet activated and waiting to spawn if some conditions are met or are entities used as either object spawners or as "sensors" and do not have a 3D model assigned.
 
 - Due to the size of some entities the camera might clip inside them. Zoom the camera out to get a better view.
 
