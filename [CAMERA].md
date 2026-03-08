@@ -154,6 +154,24 @@ Editing this value will force the game to show a duplicate of the 3D models of t
 
 - Editing this value while the **[ACZGCT] Force maximum LoD for hangar objects** is not active will cause the SpW models to show a set of landing gears under the bottom and the top of it. What causes this glitch is still unknown.
 
+----
+## Examples:
+
+- Object coordinates manipulation
+
+![aczGCET_img01a](https://github.com/user-attachments/assets/70677692-0945-4a9e-8d3a-7c30799d142c)
+![aczGCET_img01b](https://github.com/user-attachments/assets/e6f74f01-532b-4c47-98d3-48bc42092ef6)
+![aczGCET_img01c](https://github.com/user-attachments/assets/0b00c8e2-ca6a-4e5f-b2f6-fe63254cf68a)
+
+- Reflection flag enabled.
+
+![aczGCET_img01e](https://github.com/user-attachments/assets/20ac214a-6edb-4bbc-a2b4-3dc428244cac)
+
+- Glitched landing gear spawning on top and bottom of the SpWs if enabling the reflection effect while the **[ACZGCT] Force maximum LoD for hangar objects** isn't active.
+
+![aczGCET_img01g](https://github.com/user-attachments/assets/26ce822b-61a2-42df-bd45-48e1b783618c)
+
+----
 ****
 
 # Gameplay
@@ -183,9 +201,9 @@ On activation, the script will create the following entries on CE's GUI under th
 ┃
 ┗ - + Lighting values
     ┃
-    ┣ Light source intensity (Player)
-    ┣ Light source intensity (Wingman/NPC)
-    ┗ Ambient light intensity
+    ┣ Source light intensity (Player)
+    ┣ Source light intensity (Wingman/NPC)
+    ┗ Ambient source light intensity
 ```
 
 ### How to use
@@ -258,11 +276,11 @@ Activating the script while using the HUD camera view will enable a "entity view
 
 You can change the intensity of a scene's light sources, affecting the brightness of the interactable 3D objects in them. If you are using the **EXTENDED MODIFICATIONS** script, you might notice that your aircraft becomes darker when it activates due to changes in the position of the light source. With these, you can restore some of the brightness back.
 
-#### Light source intensity (Player)/(Wingman/NPC)
+#### Source light intensity (Player)/(Wingman/NPC)
 
-Changes the intensity of the light sources in the current scene, which affects all entities. **The higher the values is, the brighter the objects will become.**
+Changes the intensity of the light sources in the current scene, which affects all entities. **The higher the values are, the brighter the objects will become.**
 
-#### Ambient light intensity
+#### Ambient source light intensity
 
 Affects the overall brightness of all entities in the current scene. **Lower values will increase the brightness, while higher ones will decrease it.**
 
@@ -278,7 +296,7 @@ The reason for this is that you are looking at entities that are not yet activat
 
 - Due to the size of some entities the camera might clip inside them. Zoom the camera out to get a better view.
 
-- The light source modifiers will _only_ affect objects that can be interacted with (target-able ones).
+- The light source modifiers will _only_ affect objects that can be interacted with (target-able ones). Terrain geometry and some objects will be not affected.
 
 ****
 
