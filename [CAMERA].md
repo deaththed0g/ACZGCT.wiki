@@ -155,7 +155,7 @@ Editing this value will force the game to show a duplicate of the 3D models of t
 - Editing this value while the **[ACZGCT] Force maximum LoD for hangar objects** is not active will cause the SpW models to show a set of landing gears under the bottom and the top of it. What causes this glitch is still unknown.
 
 ----
-## Examples:
+#### Examples:
 
 - Object coordinates manipulation
 
