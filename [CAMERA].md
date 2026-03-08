@@ -105,7 +105,7 @@ The ID of the coordinates set being currently used. There are four sets in total
 
 By editing the value of this record, you can swap coordinates sets. For example, if you are in the Valais AFB's hangar (ID 0) and change this value to 2, the aircraft and SpW's 3D models will be repositioned to match their placement in the Kirwin Island hangar.
 
-**Notes:**
+**Notes**
 
 - **Putting any other value than 0 to 3 will cause the 3D models of the aircraft/SpW and the hangar lights to disappear.**
 
@@ -115,7 +115,7 @@ Displays the current position of the 3D models used by the aircraft and its SpW.
 
 The position of your SpW object as well the wingman's aircraft and SpW _are relative to yours_: if you change the position of your aircraft, your SPW and the wingman and its SpW will also move accordingly.
 
-**Notes:**
+**Notes**
 
 - _The movement for all 3D objects is limited to a single axis._
 
@@ -135,7 +135,7 @@ Plays the animation of the aircraft in the hangar. If the **[ACZGCT] Force maxim
 |1| Play animation, ends with the aircraft's canopy closed.
 |2| The game sets this value once the animation is done playing.
 
-**Note:**
+**Notes**
 
 - While on the **Deploy with this selection?** screen, if attempting to change the value of the Player's aircraft animation flag it will be reverted back to 2.
 
@@ -148,7 +148,7 @@ Editing this value will force the game to show a duplicate of the 3D models of t
 |0| Reflection disabled
 |1| Reflection enabled
 
-**Notes:**
+**Notes**
 
 - Can cause FPS drops if your SpW and your wingman and its SpW are also present in the hangar, while the **[cheat]** cheat is also active.
 
@@ -266,7 +266,7 @@ Changes the intensity of the light sources in the current scene, which affects a
 
 Affects the overall brightness of all entities in the current scene. **Lower values will increase the brightness, while higher ones will decrease it.**
 
-#### Notes:
+#### Notes
 
 - When using the third-person camera view, moving the camera way too close to your aircraft will cause it to deform. To fix this glitch just reset the camera's position or move it away from your aircraft.
 
