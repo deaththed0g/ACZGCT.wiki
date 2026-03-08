@@ -172,7 +172,6 @@ Editing this value will force the game to show a duplicate of the 3D models of t
 ![aczGCET_img01g](https://github.com/user-attachments/assets/26ce822b-61a2-42df-bd45-48e1b783618c)
 
 ----
-****
 
 # Gameplay
 
