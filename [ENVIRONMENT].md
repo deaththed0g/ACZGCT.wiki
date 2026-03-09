@@ -1,5 +1,3 @@
-# [ENVIRONMENT]
-
 ## Minimal modifications
 
 If you don't want to modify the environment settings of a stage beyond some basic settings you can enable the following cheats from the PNACH file provided:
