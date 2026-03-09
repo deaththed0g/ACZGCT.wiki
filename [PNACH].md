@@ -40,6 +40,8 @@ Will apply some modifications to the game's particle emitter system. These are:
 
 ----
 
+The trail of fire and debris that spawns after shooting a target down (including your plane) will have its point of origin moved so it gives the target the effect of going down engulfed in flames.
+
 ![aczGCET_img06b](https://github.com/user-attachments/assets/fc68983e-da4f-408a-9173-2919321f39a3)
 
 ----
@@ -48,9 +50,11 @@ Will apply some modifications to the game's particle emitter system. These are:
 
 Disables the screen blur effect used in some stages and pre-rendered cutscenes. **Heavily recommended to enable if taking screenshots at very high resolutions!.**
 
+If you are using older versions of PCSX2 (before the 2.0 update), you _really_ wanna enable this cheat, as they have inaccuracies emulating the blur effect.
+
 ----
 
-If you are using older versions of PCSX2 (older as in before the 2.0 update), you _really_ wanna enable this cheat, as they have inaccuracies emulating the blur effect.
+Screenshots taken from PCSX2 1.7.0. This build has problems emulating the screen blur effect, so this cheat will remove it.
 
 ![aczGCET_img04](https://github.com/user-attachments/assets/dca04789-0498-4b93-870a-6a15f3fb3634)
 
@@ -59,6 +63,8 @@ If you are using older versions of PCSX2 (older as in before the 2.0 update), yo
 ### IFF and TGT box HUD modifier
 
 Increases the visibility range of the target box for targets that are far from your current position, as well always display their IFF tag. Highly recommended to use it with the **Extended modifications** script, as the TGT box visibility range is tied to a stage's draw distance, which the script will modify to increase it.
+
+In some missions there are targets grouped in clusters. This might can cause some visual cluttering, making it difficult to pick a target.
 
 ----
 
