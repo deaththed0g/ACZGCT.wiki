@@ -47,8 +47,6 @@ When activated, the script will apply the following modifications to the current
 
 ---
 
-****
-
 ## Particle emitter modifier
 
 ### Activation
@@ -71,12 +69,12 @@ When activated, the following emitters will be modified to increase the amount o
 
 ### Issues
 
--Be careful when activating this script. The game was not designed to have too many particles spawning at the same time so having many smoke trails and explosions effects rendered can noticeably drop the game's framerate and **even cause emulation crashes**. The chances of slowdowns and game crashes will greatly increase if the **Extended modifications** script is also active.
+- Be careful when activating this script. The game was not designed to have too many particles spawning at the same time so having many smoke trails and explosions effects rendered can noticeably drop the game's framerate and **even cause emulation crashes**. The chances of slowdowns and game crashes will greatly increase if the **Extended modifications** script is also active.
 
- Some case where game crashes are highly likely to happen:
+  Some case where game crashes are highly likely to happen:
 
-  - Shooting multiple air targets down with multi-lock SpWs.
+    - Shooting multiple air targets down with multi-lock SpWs.
   
-  - Shooting bombers down will spawn multiple fire trail particles from their airframes. Due to the amount of bombers to shoot down in missions such as **GLACIAL SKIES** and **THE STAGE OF THE APOCALYPSE**, it's just recommended to NOT to activate this script during these missions.
+    - Shooting bombers down will spawn multiple fire trail particles from their airframes. Due to the amount of bombers to shoot down in missions such as **GLACIAL SKIES** and **THE STAGE OF THE APOCALYPSE**, it's just recommended to NOT to activate this script during these missions.
 
 - If there are many missiles launched at the same time, the smoke trail particles can glitch out and generate zig-zag patterns. This can be noticeable if the **NPC attack behavior modifier** and **Wingman attack modifier** scripts are also active, which causes NPCs to fire more often.
