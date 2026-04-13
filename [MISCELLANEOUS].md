@@ -271,7 +271,7 @@ At any point in the game click on the **Wingman attack behavior modifier** scrip
 
 ## Select mission
 
-Lets you/play enter any stage/mission.
+Lets you play/enter any stage/mission.
 
 ### Activation
 
