@@ -336,7 +336,7 @@ These scripts will modify a scene's graphic parameters and get the necessary ima
 
 While the **Gameplay** script is active, click on any of the scripts under the **[IMAGE RENDER CREATION]** to activate the desired function.
 
-### Isolate 3D objects
+#### Isolate 3D objects
 
 Will remove the background and any particle effect in the scene, leaving only your aircraft, NPCs and interactable objects against a pitch black color background.
 
