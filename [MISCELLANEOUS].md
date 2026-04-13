@@ -25,9 +25,7 @@ D-PAD DOWN | Set rotation to -45°
 
 ### Notes
 
-- While on this mode, the HUD will stop updating and will display the last values before the script was activated and until deactivation. The radar however will keep track of the objects around the spot where you activated the script.
-
-The radar used in the pause screen will not be affected by this script either.
+- While on this mode, the HUD will stop updating and will display the last values before the script was activated and until deactivation. The radar however will keep track of the objects around the spot where you activated the script. The radar used in the pause screen will not be affected by this script either.
 
 - Some special attacks (such as the ADFX-02's MPBM or Excalibur's laser) can still damage/shoot you down. If you have special codes that give your aircraft full immunity, use them!
 
