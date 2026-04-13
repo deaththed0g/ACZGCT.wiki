@@ -16,11 +16,12 @@ This can cause significant performance drops if the model of your SpW as well yo
 
 ![aczGCET_img01d](https://github.com/user-attachments/assets/f1fd686d-a48b-4b85-b0a2-b647585256c5)
 
+Left picture shows the game using the less detailed model for the wingman's aircraft, right picture shows the higher detailed one.
 ----
 
 ### Force maximum LoD for NPC objects during a mission
 
-Will force the game to display the highest level of detail for all entities in the current mission. This will prevent their 3D models from switching to their low-poly versions when the camera is far away from them (the "dorito" thing). The cheat will also increase the visibility range of of these entities allowing you see them from far away, especially when the **EXTENDED MODIFICATIONS** script is enabled.
+Will force the game to display the highest level of detail for all entities in the current mission. This will prevent their 3D models from switching to their low-poly versions (the "doritos") when the camera is far away from them. The cheat will also increase the visibility range of of these entities allowing you see them from far away, especially when the **EXTENDED MODIFICATIONS** script is enabled.
 
 ### Force maximum terrain geometry/texture LoD
 
@@ -46,7 +47,7 @@ The trail of fire and debris that spawns after shooting a target down (including
 
 Disables the screen blur effect used in some stages and pre-rendered cutscenes. **Heavily recommended to enable if taking screenshots at very high resolutions!.**
 
-If you are using older versions of PCSX2 (before the 2.0 update), you _really_ wanna enable this cheat, as they have inaccuracies emulating the blur effect.
+If you are using older versions of PCSX2 (before the 2.0 update), it is recommended that is cheat is enabled as they have inaccuracies emulating the blur effect.
 
 ----
 
@@ -60,7 +61,7 @@ Screenshots taken from PCSX2 1.7.0. This build has problems emulating the screen
 
 Increases the visibility range of the target box for targets that are far from your current position, as well always display their IFF tag. Highly recommended to use it with the **Extended modifications** script, as the TGT box visibility range is tied to a stage's draw distance, which the script will modify to increase it.
 
-In some missions there are targets grouped in clusters. This might can cause some visual cluttering, making it difficult to pick a target.
+In some missions there are targets grouped in clusters. This might can cause some visual cluttering making it difficult to pick a target.
 
 ----
 
@@ -71,4 +72,4 @@ In some missions there are targets grouped in clusters. This might can cause som
 
 ### Wingman engagement modifier
 
-The engagement range of your wingmen will be increased letting them engage targets that are even further from your position. Best used with the **WINGMAN ATTACK MODIFIER** script enabled.
+The engagement range of your wingmen will be increased, allowing them to target enemies farther away on the map. Best used with the **WINGMAN ATTACK MODIFIER** script enabled.
