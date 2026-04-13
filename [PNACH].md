@@ -17,6 +17,7 @@ This can cause significant performance drops if the model of your SpW as well yo
 ![aczGCET_img01d](https://github.com/user-attachments/assets/f1fd686d-a48b-4b85-b0a2-b647585256c5)
 
 Left picture shows the game using the less detailed model for the wingman's aircraft, right picture shows the higher detailed one.
+
 ----
 
 ### Force maximum LoD for NPC objects during a mission
