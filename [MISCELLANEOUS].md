@@ -27,11 +27,13 @@ D-PAD DOWN | Set rotation to -45°
 
 - While on this mode, the HUD will stop updating and will display the last values before the script was activated and until deactivation. The radar however will keep track of the objects around the spot where you activated the script.
 
+The radar used in the pause screen will not be affected by this script either.
+
 - Some special attacks (such as the ADFX-02's MPBM or Excalibur's laser) can still damage/shoot you down. If you have special codes that give your aircraft full immunity, use them!
 
 - You can still run out of time or fail the mission due to exiting the engagement area.
 
-- The free movement mode seems to be a remnant of a debug/developer toolset. The fact that the movement actions already mapped to the DualShock 2's buttons gives this speculation more credence.
+- The free movement mode seems to be a remnant of a debug/developer toolset. Movement actions already mapped to the DualShock 2's buttons gives this speculation more credence.
 
 ****
 
@@ -350,7 +352,7 @@ Again, does the same as the previous scripts but only leaves the particles effec
 
 ### Notes
 
-- The **Generate alpha mask** and **Isolate VFX** will not work while using the COKCPIT camera view.
+- The **Generate alpha mask** and **Isolate VFX** will not work while using the COCKPIT camera view.
 
 - You can only have script active at the time.
 
