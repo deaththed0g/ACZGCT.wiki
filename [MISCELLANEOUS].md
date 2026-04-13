@@ -340,15 +340,15 @@ While the **Gameplay** script is active, click on any of the scripts under the *
 
 Will remove the background and any particle effect in the scene, leaving only your aircraft, NPCs and interactable objects against a pitch black color background.
 
-### Generate alpha mask
+#### Generate alpha mask
 
 Does the same as the as previous script but makes your aircraft, NPCs and interactable objects white against a pitch black color background.
 
-### Isolate VFX
+#### Isolate VFX
 
 Again, does the same as the previous scripts but only leaves the particles effects that have spawned in the current scene.
 
-### Notes
+#### Notes
 
 - The **Generate alpha mask** and **Isolate VFX** will not work while using the COCKPIT camera view.
 
