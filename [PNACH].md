@@ -4,10 +4,6 @@
 
 Needed for the **GAMEPLAY** script camera in order to enable the freecam during missions. Unintended side-effects of this cheat if enabled are:
 
-- **You will not be able to skip landing/take-off/refueling sequences.** Trying to skip them will pause the game instead.
-
-- You will able to pause the game after getting shoot down letting you restart or quit the mission. You can also be able to pause the game as soon the mission starts.
-
 - When paused, the right analog stick will still react to your inputs.
 
 ### Force maximum LoD for hangar planes
