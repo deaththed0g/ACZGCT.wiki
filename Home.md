@@ -5,3 +5,5 @@ If this is your first time in this section and don't know how to use Cheat Engin
 - [PCSX2: PNACH and cheat management](https://gist.github.com/deaththed0g/a588dda1088768f443da98aaafc73ea8)
 
 The rest of the information on this table can be found on the articles to the right of this page.
+
+**Avoid the usage of save states and the TURBO function when using any of those scripts, as they can potentially cause issues and game/emulator crashes.**
