@@ -6,4 +6,4 @@ If this is your first time in this section and don't know how to use Cheat Engin
 
 The rest of the information on this table can be found on the articles to the right of this page.
 
-**Avoid the usage of save states and the TURBO/FAST FORWARD function when using any of those scripts, as they can potentially cause issues and game/emulator crashes.**
+**Avoid the usage of save states and the TURBO/FAST FORWARD function when using any of those scripts.** Some of them use the loading screen to apply the changes and the free-camera scripts do not work correctly when loading save states, which can potentially lead to game/emulator crashes.
