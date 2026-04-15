@@ -32,6 +32,7 @@ Will force the highest level of detail available for terrain geometry as well fo
 
 Will apply some modifications to the game's particle emitter system. These are:
 
+- How godrays are rendered in some stages that use them.
 - The position of fire trail that spawns behind your aircraft when you are shoot down.
 - The removal of the distortion effect that appears when a MPBM missile detonates.
 - The movement of the clouds in a stage will be completely stopped.
