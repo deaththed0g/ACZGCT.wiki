@@ -58,12 +58,12 @@ On activation, the script will create the following entries on CE's address list
 
 |**KEY**|**ACTION**[*]
 |-|---------------
-|W| Move camera forwards
-|S| Move camera backwards
+|W| Move camera up
+|S| Move camera down
 |A| Move camera to the left
 |D| Move camera to the right
-|Q| Move camera down
-|E| Move camera up
+|Q| Move camera backwards
+|E| Move camera forwards
 
 |**KEY**|**ACTION**
 |-|---------------
@@ -211,13 +211,12 @@ On activation, the script will create the following entries on CE's GUI under th
 
 |**KEY**|**ACTION [1]**
 |-|---------------
-|W| Move camera forwards
-|S| Move camera backwards
+|W| Move camera up
+|S| Move camera down
 |A| Move camera to the left
 |D| Move camera to the right
-|Q| Move camera down
-|E| Move camera up
-
+|Q| Move camera backwards
+|E| Move camera forwards
 [1] The directional movement keys will not follow the orientation of the camera.
 
 |**KEY**|**ACTION [2][3]**
