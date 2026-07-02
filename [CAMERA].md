@@ -80,7 +80,7 @@ On activation, the script will create the following entries on CE's address list
 |NUM 9| Reset camera axis
 |NUM +| Increase camera movement speed
 |NUM -| Decrease camera movement speed
-|SPACEBAR| Reset camera position, axis and object placement
+|SPACEBAR| Reset camera position, axis, object placement and screen projection
 
 [*] The directional movement keys will not follow the orientation of the camera.
 
@@ -230,6 +230,7 @@ On activation, the script will create the following entries on CE's GUI under th
 |O| Move camera (anchor) up
 
 [2] The entries labeled with the **(anchor)** tag will move the point of origin of the camera.
+
 [3] Only available when activating the script while using the third-person camera view.
 
 |**KEY**|**ACTION**
@@ -248,9 +249,9 @@ On activation, the script will create the following entries on CE's GUI under th
 |NUM 9| Reset object placement
 |NUM +| Increase camera movement speed
 |NUM -| Decrease camera movement speed
-|SPACEBAR| Reset camera position and axis
 |NUMBER KEY 1| Switch focus on previous entity [4]
 |NUMBER KEY 2| Switch focus on next entity [4]
+|SPACEBAR| Reset camera position, axis, screen projection and lighting values
 
 [4] Only available when activating the script while using HUD camera view.
 
@@ -323,24 +324,24 @@ While in a sortie/mission, click on the **Adjust third person camera distance** 
 
 ****
 
-## Adjust camera distortion
+## Camera distortion
 
-Lets you adjust the geometric perspective of the camera creating a pincushion/barrel distortion effect.
+Lets you adjust the screen projection of the camera creating a pincushion/barrel distortion effect.
 
 ### Activation
 
-This script requires the **Gameplay** script to be active before using. Once it's active just click on this one to enable it.
+Can be used as long the **Hangar** or **Gameplay** scripts are active.
 
 ### How to use
 
 |**KEY**|**ACTION**
 |-|---------------
-|UP ARROW KEY| Increase "pincushion" distortion
-|DOWN ARROWN KEY| Increase "barrel" distortion
-|LEFT ARROW KEY| Reset camera distortion
+|UP ARROW KEY| Distort screen projection towards the "pincushion" effect
+|DOWN ARROWN KEY| Distort screen projection towards the "barrel" effect
+|LEFT ARROW KEY| Reset screen projection
 
 ### Notes
 
-- **This function is very unstable and can potentially lead to game and emulator crashes!.** When distorting the camera towards a "pincushion" effect the performance will drop as more objects and particles are rendered in the scene to the point of making the game/emulator crash. The chances of game crashes is further increased by scripts like the **Extended modifications** and **Particle emitter modifier** ones are active, as well if LoD-increasing cheats in the PNACH file provided are also active.
+- **This function is very unstable and can potentially lead to game and emulator crashes!.** When the screen projection is being distorted towards a "pincushion" effect, the performance will drop as more objects and particles are rendered in the scene to the point of making the game/emulator crash. The chances of game crashes is further increased by scripts like the **Extended modifications** and **Particle emitter modifier** ones are active, as well if LoD-increasing cheats in the PNACH file provided are also active.
 
 ****
