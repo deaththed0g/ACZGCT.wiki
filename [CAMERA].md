@@ -221,12 +221,12 @@ On activation, the script will create the following entries on CE's GUI under th
 
 |**KEY**|**ACTION [2][3]**
 |-|---------------
-|I| Move camera (anchor) forwards
-|K| Move camera (anchor) backwards
+|I| Move camera (anchor) up
+|K| Move camera (anchor) down
 |J| Move camera (anchor) to the left
 |L| Move camera (anchor) to the right
-|U| Move camera (anchor) down
-|O| Move camera (anchor) up
+|U| Move camera (anchor) backwards
+|O| Move camera (anchor) forwards
 
 [2] The entries labeled with the **(anchor)** tag will move the point of origin of the camera.
 
