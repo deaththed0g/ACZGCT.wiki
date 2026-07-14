@@ -337,7 +337,7 @@ Can be used as long the **Hangar** or **Gameplay** scripts are active.
 |**KEY**|**ACTION**
 |-|---------------
 |UP ARROW KEY| Distort screen projection towards the "pincushion" effect
-|DOWN ARROWN KEY| Distort screen projection towards the "barrel" effect
+|DOWN ARROW KEY| Distort screen projection towards the "barrel" effect
 |LEFT ARROW KEY| Reset screen projection
 
 ### Notes
