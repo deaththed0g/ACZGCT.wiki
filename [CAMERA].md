@@ -342,6 +342,10 @@ Can be used as long the **Hangar** or **Gameplay** scripts are active.
 
 ### Notes
 
-- **This function is very unstable and can potentially lead to game and emulator crashes!.** When the screen projection is being distorted towards a "pincushion" effect, the performance will drop as more objects and particles are rendered in the scene to the point of making the game/emulator crash. The chances of game crashes is further increased by scripts like the **Extended modifications** and **Particle emitter modifier** ones are active, as well if LoD-increasing cheats in the PNACH file provided are also active.
+- **This function is very unstable and can potentially lead to game and emulator crashes!.** When distorting the camera towards a "pincushion" effect the performance will drop as more objects are rendered in the scene to the point of making the game/emulator crash. The chances of game crashes is further increased by scripts like the **Extended modifications** and **Particle emitter modifier** ones are active, as well if LoD-increasing cheats in the PNACH file provided are also active.
+
+  While the script will limit the distortion amount that can be applied to prevent this issue, it's also recommended to use the environment and particle emitter modifier scripts with precaution and make sure the scene is not filled with too many objects.
+
+- The dynamic shadow cast on the plane will be removed when using the "entity viewer" mode. The reason for this is that the shadow will graphically glitch when adjusting the camera's geometric perspective. It will be restored as soon this script or the **Gameplay** one are disabled.
 
 ****
